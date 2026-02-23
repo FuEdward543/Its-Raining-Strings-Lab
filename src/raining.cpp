@@ -1,5 +1,8 @@
+#include <algorithm>
 #include <string>
+#include <vector>
+using namespace std;
 
-std::string hello() {
-   return "Hello World!";
+void sortStrings(vector<string> outputVector) {
+    sort(outputVector.begin(), outputVector.end());
 }

@@ -2,4 +2,4 @@
 
 #include <string>
 
-std::string hello();
+void sortStrings(vector<string> outputVector);
